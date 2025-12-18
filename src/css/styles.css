@@ -492,3 +492,70 @@ footer {
         gap: 1.5rem;
     }
 }
+
+/* Heads-up display for the firefly simulation */
+#firefly-hud {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    background: rgba(20, 14, 8, 0.65);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    color: var(--color-text);
+    font-size: 0.85rem;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(10px) saturate(160%);
+    -webkit-backdrop-filter: blur(10px) saturate(160%);
+    z-index: 1200;
+    pointer-events: none;
+    max-width: min(280px, 40vw);
+}
+
+#firefly-hud strong {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 0.25rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+#firefly-hud .hud-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+    white-space: nowrap;
+}
+
+#firefly-hud .hud-row span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--color-muted);
+}
+
+#firefly-hud .hud-row span:nth-child(even) {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+#firefly-hud .hint {
+    margin-top: 0.35rem;
+    color: var(--color-muted);
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+@media (max-width: 600px) {
+    #firefly-hud {
+        left: 0.75rem;
+        right: 0.75rem;
+        bottom: 0.75rem;
+        max-width: none;
+    }
+}
