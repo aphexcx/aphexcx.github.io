@@ -14,8 +14,6 @@
     "blog": "https://medium.com/aphex-cx"
   },
   "hero": {
-    "name": "Afik Cohen",
-    "tagline": "Software & ML Engineer",
-    "summary": "Building the future of software by combining mobile, machine learning and interactive art. Currently working on AI‑powered developer tools and large‑scale mobile apps."
+    "name": "Afik Cohen"
   }
 }

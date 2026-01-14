@@ -7,10 +7,16 @@ permalink: false
     
 <div class="projects-grid">
 
+<a href="https://houmanoids.com" target="_blank" class="project-card align-bottom">
+<img src="/assets/houmanoids.png" alt="Houmanoids" />
+<h3>Houmanoids</h3>
+<p>I co-founded <strong>Houmanoids</strong> to deploy autonomous robots (humanoids, quadrupeds, and mobile service bots). We make it easy to deploy robots for security patrols & monitoring at medical facilities, schools, and residential complexes.</p>
+</a>
+
 <a href="https://chatwithwave.com" target="_blank" class="project-card align-bottom">
 <img src="/assets/wave-chat.gif" alt="Wave" />
 <h3>Wave</h3>
-<p>At <strong>Fairbrook AI</strong> I'm building <em>Wave</em>, a social voice app that merges live chat, text and recorded voice so you never have to schedule calls. Chatlines are always on and friends can drop in whenever.</p>
+<p>At <strong>Fairbrook AI</strong> I built <em>Wave</em>, a social voice app that merges live chat, text and recorded voice so you never have to schedule calls. Chatlines are always on and friends can drop in whenever.</p>
 </a>
 
 <a href="https://codeflash.ai" target="_blank" class="project-card">

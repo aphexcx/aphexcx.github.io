@@ -4,12 +4,11 @@ permalink: false
 ---
 ## About
 Hi, I'm **Afik**! (/ɑˈfiːk/; *rhymes with "seek"*)
-- Most recently co-founder & CTO [Fairbrook AI](https://fairbrook.ai) 
-- Co-founded [Codeflash](https://codeflash.ai) 
-- Worked at [Morph Labs](morph.so) 
-- Early technical staff at [Perplexity](https://perplexity.ai) 
-
-Currently open to research engineering roles in SF (in-person/hybrid) - <a href="mailto:&#97;&#112;&#104;&#101;&#120;&#64;&#97;&#112;&#104;&#101;&#120;&#46;&#99;&#120;">let's work together</a>
+- Co-founder & CTO [Houmanoids](https://houmanoids.com) - deploying autonomous robots in and around buildings 
+- Previously co-founder & CTO [Fairbrook AI](https://fairbrook.ai)
+- Co-founded [Codeflash](https://codeflash.ai)
+- Worked at [Morph Labs](morph.so)
+- Early technical staff at [Perplexity](https://perplexity.ai)
 
 ## Problems I'm currently interested in
 - Reinforcement learning, particularly the [big world hypothesis](https://khurramjaved.com/the_big_world_hypothesis.html)
